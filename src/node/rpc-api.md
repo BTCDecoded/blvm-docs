@@ -197,7 +197,7 @@ On regtest at genesis, `"blocks": 0`, `"difficulty": 1.0`, and `"initialblockdow
 
 Submit a hex-encoded signed transaction. Returns the txid on success.
 
-Parameters, in order: the hex, `maxfeerate` (BTC per kvB), `maxburnamount` (BTC), and `allowhighfees`. An omitted `maxfeerate` is 0.10 unless `allowhighfees` is true, which removes the cap. An omitted `maxburnamount` is 0, so an unspendable output with a positive value is rejected.
+Parameters, in order: the hex, `maxfeerate` (BTC per kvB), `maxburnamount` (BTC), and `allowhighfees`. An omitted `maxfeerate` is 0.10 unless `allowhighfees` is true, which removes the cap. An omitted `maxburnamount` is 0, so an unspendable output with a positive value is rejected. A burn above `maxburnamount` is rejected before any package member is admitted. A txid already in the pool is announced and kept. A different witness for that txid is reported and does not replace it.
 
 ```bash
 # Testnet example. Other ports: Protocol variants.

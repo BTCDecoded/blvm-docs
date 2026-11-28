@@ -12,7 +12,7 @@ The protocol layer (`blvm-protocol`) abstracts Bitcoin protocol for multiple var
 3. blvm-protocol (Bitcoin abstraction) ← THIS CRATE
 4. blvm-node (full node implementation)
 5. blvm-sdk (developer toolkit)
-6. blvm-commons (governance enforcement)
+6. blvm-commons (governance tools; enforcement is off)
 ```
 
 Full stack: [Stack overview](../architecture/system-overview.md).

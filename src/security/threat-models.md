@@ -316,7 +316,7 @@ LAN peers are capped, and internet checkpoints are the control. The caps, the ch
 The threat model and security boundaries include:
 - Node security boundaries (what node handles vs. never handles)
 - Module system security (process isolation, sandboxing)
-- Threat models (pre-production, mainnet)
+- Threat models (mainnet)
 - Attack vectors and mitigations
 - Security hardening roadmap
 - RPC security (authentication, rate limiting)

@@ -4,7 +4,7 @@ On-chain proposal tracking and optional webhook notifications for **`blvm-node`*
 
 ## Overview
 
-**blvm-governance** subscribes to chain events and can forward governance-related signals to an operator webhook (module-specific config). It does **not** replace tier signatures or repository governance rules.
+**blvm-governance** is not loaded by a fresh node. On a node you run, it posts events to `webhook_url`. On one machine it can listen and forward block posts to `blvm-commons`. It does not start `blvm-commons`, it does not accept GitHub webhooks, and it does not replace tier signatures or repository governance rules.
 
 **Repository:** [BTCDecoded/blvm-governance](https://github.com/BTCDecoded/blvm-governance)
 
@@ -22,11 +22,17 @@ registry_url = "https://raw.githubusercontent.com/BTCDecoded/blvm/main/registry/
 blvm-governance = "0.1.*"
 ```
 
-Optional node override:
+Optional node override. A node that posts out sets `webhook_url`. The one process in front of `blvm-commons` leaves that empty, listens, and names the app:
 
 ```toml
 [modules.blvm-governance]
-webhook_url = "https://example.com/governance-hook"
+webhook_url = "http://127.0.0.1:9417/webhooks/block"
+```
+
+```toml
+[modules.blvm-governance]
+listen = "127.0.0.1:9417"
+commons_url = "http://127.0.0.1:3000"
 ```
 
 Module data dir config: `<modules.data_dir>/blvm-governance/config.toml` (same keys).

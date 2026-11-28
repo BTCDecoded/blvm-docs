@@ -70,7 +70,7 @@ flowchart TD
 
 ### Software maturity
 
-- **Required acknowledgment:** BLVM remains **pre-production for mainnet high assurance** unless your organization has independently validated releases: see **[Threat models](threat-models.md)** and **[security policy](https://github.com/BTCDecoded/blvm-node/blob/main/SECURITY.md)**.
+- **Release status:** The [project status page](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md) is the status record. See **[Threat models](threat-models.md)** and **[security policy](https://github.com/BTCDecoded/blvm-node/blob/main/SECURITY.md)**.
 
 ## Before mainnet (first sync checklist)
 

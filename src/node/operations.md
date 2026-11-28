@@ -47,7 +47,7 @@ The sample `TimeoutStartSec` is 61 seconds: an empty regtest start reached `RPC 
 
 `systemctl stop` sends `SIGTERM`. RPC `stop` sets the same shutdown watch, so both end the process. The main loop then waits up to 30 seconds. A second timer exits 0 at 180 seconds if that wait cannot finish. A service timeout at or below 180 seconds kills the flush the process is still allowing. The sample unit uses 240 seconds.
 
-Logs go to stderr. Under systemd, journald collects them. The sample sets `NO_COLOR=1`. It does not add a log file.
+Logs go to stderr. Under systemd, journald collects them. The sample sets `NO_COLOR=1`. It does not add a log file. A configured file log rotates at the UTC day boundary or when the file passes 200 MiB.
 
 A fresh config loads `blvm-zmq`. The module's own manifest binds `127.0.0.1:28332`. Two nodes on one host collide on that port. `/metrics` uses the same auth as RPC once a cookie or password is set. This page does not install LND, CLN, or Prometheus.
 
