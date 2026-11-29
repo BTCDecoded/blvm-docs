@@ -44,15 +44,16 @@ This sample sets an admin bearer token. When no RPC password is set, the process
 
 ## 3. Check chain state
 
-Regtest uses RPC port **18443**. The other networks are in [Protocol variants](../protocol/overview.md#protocol-variants):
+Regtest uses RPC port **18443**. The other networks are in [Protocol variants](../protocol/overview.md#protocol-variants). Every RPC call needs credentials, read-only ones included, so this uses the token from step 2:
 
 ```bash
 curl -s -X POST http://127.0.0.1:18443 \
  -H "Content-Type: application/json" \
+ -H "Authorization: Bearer quickstart" \
  -d '{"jsonrpc":"2.0","method":"getblockchaininfo","params":[],"id":1}'
 ```
 
-Expected at genesis: `"chain":"regtest"` and `"blocks":0`.
+Expected at genesis: `"chain":"regtest"` and `"blocks":0`. Without the `Authorization` header you get HTTP **401** (`Authentication required`).
 
 ## 4. Mine one block (regtest)
 
@@ -62,10 +63,10 @@ Expected at genesis: `"chain":"regtest"` and `"blocks":0`.
 curl -s -X POST http://127.0.0.1:18443 \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer quickstart" \
- -d '{"jsonrpc":"2.0","method":"generatetoaddress","params":[1,"bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4"],"id":2}'
+ -d '{"jsonrpc":"2.0","method":"generatetoaddress","params":[1,"bcrt1qw508d6qejxtdg4y5r3zarvary0c5xw7kygt080"],"id":2}'
 ```
 
-Expected: JSON result with an array of one block hash (hex). Without the Bearer header you get HTTP **403** (`requires admin privileges`).
+Expected: JSON result with an array of one block hash (hex). Regtest addresses start with `bcrt1`. Without the `Authorization` header you get the same 401 as in step 3.
 
 ## 5. Confirm the new height
 
