@@ -53,7 +53,7 @@ curl -s -X POST http://127.0.0.1:18443 \
  -d '{"jsonrpc":"2.0","method":"getblockchaininfo","params":[],"id":1}'
 ```
 
-Expected at genesis: `"chain":"regtest"` and `"blocks":0`. Without the `Authorization` header you get `{"error":{"code":401,"message":"Authentication required"}}`.
+Expected at genesis: `"chain":"regtest"` and `"blocks":0`. Without the `Authorization` header you get HTTP **401** (`Authentication required`).
 
 ## 4. Mine one block (regtest)
 
