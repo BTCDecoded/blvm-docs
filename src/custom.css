@@ -194,6 +194,10 @@
   color: var(--links);
 }
 
+.commons-nav a.site-home {
+  font-weight: 650;
+}
+
 /* The search field stays on the page. mdBook starts it hidden behind the icon. */
 #search-wrapper.hidden {
   display: block !important;
