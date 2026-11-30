@@ -1,21 +1,25 @@
 #!/usr/bin/env python3
-"""Add the Commons menu to each built book page.
+"""Add the site menu to each built book page.
 
-The chapter sidebar stays. This is the site menu from thebitcoincommons.org.
+The chapter sidebar stays. The first links leave the manual for BTCDecoded
+and the docs hub. The rest is the menu from thebitcoincommons.org.
 """
 from __future__ import annotations
 
 import sys
 from pathlib import Path
 
-NAV = """<nav class="commons-nav" aria-label="Bitcoin Commons">
+NAV = """<nav class="commons-nav" aria-label="Site">
+  <a class="site-home" href="https://btcdecoded.org/">BTCDecoded</a>
+  <a href="https://docs.btcdecoded.org/">Docs</a>
+  <a href="https://docs.btcdecoded.org/intelligence/">Intelligence</a>
   <a href="https://thebitcoincommons.org/#pipeline">Specification</a>
   <a href="https://thebitcoincommons.org/#implementations">Install</a>
   <a href="https://thebitcoincommons.org/whitepaper.html">White paper</a>
   <a href="https://thebitcoincommons.org/#governance">Governance</a>
   <a href="https://thebitcoincommons.org/ecosystem.html">Ecosystem</a>
   <a href="https://thebitcoincommons.org/#faq">FAQ</a>
-  <a href="https://docs.btcdecoded.org/blvm/" aria-current="page">Documentation</a>
+  <a href="https://docs.btcdecoded.org/blvm/" aria-current="page">BLVM manual</a>
 </nav>
 """
 

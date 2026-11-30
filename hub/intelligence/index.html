@@ -14,15 +14,18 @@
   <body>
     <div class="wrap">
       <header class="site">
-        <a href="/">BTCDecoded docs</a>
-        <nav aria-label="Bitcoin Commons">
+        <a href="https://btcdecoded.org/">BTCDecoded</a>
+        <nav aria-label="Site">
+          <a class="site-home" href="https://btcdecoded.org/">Home</a>
+          <a href="/">Docs</a>
+          <a href="/blvm/">BLVM manual</a>
+          <a href="/intelligence/" aria-current="page">Intelligence</a>
           <a href="https://thebitcoincommons.org/#pipeline">Specification</a>
           <a href="https://thebitcoincommons.org/#implementations">Install</a>
           <a href="https://thebitcoincommons.org/whitepaper.html">White paper</a>
           <a href="https://thebitcoincommons.org/#governance">Governance</a>
           <a href="https://thebitcoincommons.org/ecosystem.html">Ecosystem</a>
           <a href="https://thebitcoincommons.org/#faq">FAQ</a>
-          <a href="/blvm/">Documentation</a>
         </nav>
       </header>
       <main>
@@ -55,9 +58,7 @@
           </dl>
           <p>
             <code>tools/list</code> is public. <code>tools/call</code> needs the key.
-            Agents: fetch <a href="https://btcdecoded.org/for-agents.md">/for-agents.md</a>.
-            Holding goes to OwnandKeep through the public <code>hold</code> tool.
-            The skill is <a href="https://btcdecoded.org/intelligence/SKILL.md">/intelligence/SKILL.md</a>.
+            Agents: the skill is <a href="https://btcdecoded.org/skills/SKILL.md">/skills/SKILL.md</a>.
           </p>
           <pre>curl -s https://mcp.btcdecoded.org/mcp \
   -H "Authorization: Bearer YOUR_API_KEY" \
