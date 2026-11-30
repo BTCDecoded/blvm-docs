@@ -1,38 +1,29 @@
 #!/usr/bin/env python3
-"""Add the site menu to each built book page.
+"""Add a home link to the book's own menu bar.
 
-The chapter sidebar stays. The first links leave the manual for BTCDecoded
-and the docs hub. The rest is the menu from thebitcoincommons.org.
+The chapter sidebar and its toggle stay as mdBook built them. A second menu
+in front of #body-container sits under the fixed sidebar, so those links
+do not receive clicks.
 """
 from __future__ import annotations
 
 import sys
 from pathlib import Path
 
-NAV = """<nav class="commons-nav" aria-label="Site">
-  <a class="site-home" href="https://btcdecoded.org/">BTCDecoded</a>
-  <a href="https://docs.btcdecoded.org/">Docs</a>
-  <a href="https://docs.btcdecoded.org/intelligence/">Intelligence</a>
-  <a href="https://thebitcoincommons.org/#pipeline">Specification</a>
-  <a href="https://thebitcoincommons.org/#implementations">Install</a>
-  <a href="https://thebitcoincommons.org/whitepaper.html">White paper</a>
-  <a href="https://thebitcoincommons.org/#governance">Governance</a>
-  <a href="https://thebitcoincommons.org/ecosystem.html">Ecosystem</a>
-  <a href="https://thebitcoincommons.org/#faq">FAQ</a>
-  <a href="https://docs.btcdecoded.org/blvm/" aria-current="page">BLVM manual</a>
-</nav>
-"""
-
-MARKER = 'class="commons-nav"'
+HOME = '<a class="site-home" href="https://btcdecoded.org/" title="BTCDecoded">BTCDecoded</a>'
+NEEDLE = '<div class="right-buttons">'
 
 
 def insert(html: str) -> str:
-    if MARKER in html:
+    if 'class="site-home"' in html:
         return html
-    needle = "<body>"
-    if needle not in html:
+    if NEEDLE not in html:
         return html
-    return html.replace(needle, "<body>\n" + NAV, 1)
+    return html.replace(
+        NEEDLE,
+        NEEDLE + "\n                        " + HOME,
+        1,
+    )
 
 
 def main() -> int:
@@ -47,7 +38,7 @@ def main() -> int:
         if updated != text:
             path.write_text(updated, encoding="utf-8")
             n += 1
-    print(f"commons menu inserted in {n} pages")
+    print(f"home link inserted in {n} pages")
     return 0
 
 
