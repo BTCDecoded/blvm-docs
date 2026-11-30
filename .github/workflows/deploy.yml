@@ -97,7 +97,7 @@ jobs:
             exit 1
           fi
 
-      - name: Add the Commons menu to the book
+      - name: Add the home link to the book menu
         run: python3 scripts/inject-commons-nav.py book
 
       - name: Copy and inject custom.css

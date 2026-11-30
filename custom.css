@@ -198,6 +198,15 @@
   font-weight: 650;
 }
 
+#menu-bar a.site-home {
+  color: var(--fg);
+  font-weight: 650;
+  line-height: var(--menu-bar-height);
+  padding: 0 10px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
 /* The search field stays on the page. mdBook starts it hidden behind the icon. */
 #search-wrapper.hidden {
   display: block !important;
