@@ -70,7 +70,7 @@ blvm --data-dir ~/.blvm
 | Symptom | Fix |
 |---------|-----|
 | Migration refused / lock error | Stop **`bitcoind`**; remove stale **`chainstate/LOCK`** or **`bitcoind.pid`** only when Core is not running |
-| Wrong chain after migrate | Set **`--network`** to match the Core datadir (mainnet / testnet / regtest) |
+| Wrong chain after migrate | Set **`--network`** to match the Core datadir (mainnet / testnet / testnet4 / signet / regtest) |
 | Re-import on every start | Check **`blvm_meta/migration.json`** under the BLVM store; use **`--no-auto-migrate`** after a successful migrate |
 | Pruned Core datadir | Use a full node copy; default **`reuse_core_block_files`** requires readable block files at the tip |
 | Disk filling during migrate | Default should **not** copy blocks; if copying, set **`reuse_core_block_files = false`** explicitly: otherwise check you are not re-migrating into a fresh store with reuse disabled |
@@ -107,7 +107,7 @@ For Core chainstate import errors (LevelDB `.ldb` vs RocksDB layout, mixed `.ldb
 **Symptoms**: Node starts but shows 0 connections
 
 **Solutions**:
-- Check firewall settings (port 8333 for mainnet, 18333 for testnet)
+- Check firewall settings (P2P port 8333 mainnet, 18333 testnet, 48333 testnet4, 38333 signet, 18444 regtest)
 - Verify network connectivity
 - Try adding manual peers: `persistent_peers` in `blvm.toml`, or the **`addnode`** RPC method after the node is up
 - Check DNS seed resolution

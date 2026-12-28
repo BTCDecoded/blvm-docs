@@ -1,5 +1,7 @@
 # Payment module (`blvm-payment`)
 
+Listed in [`registry/modules.json`](https://github.com/BTCDecoded/blvm/blob/main/registry/modules.json). Pin it under `[modules]` for [registry bootstrap](overview.md#registry-bootstrap-recommended).
+
 Process-isolated module providing BIP70 payment state machines, vaults, payment pools, and batch/congestion RPC methods. **Not** included in the default module pins on a fresh node (`default_enabled_modules` pins `blvm-miniscript`, `blvm-zmq`, and `blvm-index`).
 
 **Repository:** [BTCDecoded/blvm-payment](https://github.com/BTCDecoded/blvm-payment)

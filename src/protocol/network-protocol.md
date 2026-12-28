@@ -10,7 +10,7 @@ Bitcoin **P2P wire format** and framing in **blvm-protocol**. For the protocol e
 
 | Field | Size | Role |
 |-------|------|------|
-| Magic | 4 bytes | Separates mainnet / testnet / regtest on the wire |
+| Magic | 4 bytes | Separates mainnet / testnet / testnet4 / signet / regtest on the wire |
 | Command | 12 bytes | NUL-padded ASCII (`version`, `inv`, `block`, …) |
 | Length | 4 bytes | Payload size (LE uint32) |
 | Checksum | 4 bytes | Integrity check on payload |

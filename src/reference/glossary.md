@@ -16,7 +16,7 @@ Key terms and concepts used throughout the BLVM documentation.
 
 **blvm-consensus** - Optimized mathematical implementation of Bitcoin consensus rules with [formal verification](../consensus/formal-verification.md). Builds on **blvm-primitives**; block/script logic in `block/` and `script/` submodules. See [Consensus Overview](../consensus/overview.md).
 
-**blvm-protocol** - Protocol abstraction layer for multiple Bitcoin variants (mainnet, testnet, regtest) while maintaining consensus compatibility. Uses **blvm-primitives**. See [Protocol Overview](../protocol/overview.md).
+**blvm-protocol** - Protocol abstraction layer for multiple Bitcoin variants (mainnet, testnet, testnet4, signet, regtest) while maintaining consensus compatibility. Uses **blvm-primitives**. See [Protocol Overview](../protocol/overview.md).
 
 **blvm-node** - Bitcoin node implementation with [storage](../node/storage-backends.md), [networking](../node/transport-abstraction.md), [RPC](../node/rpc-api.md), and [mining](../node/mining.md) capabilities. Intended as the reference full node; treat production deployment like any consensus-adjacent system (hardening, monitoring, [System Status](https://github.com/BTCDecoded/.github/blob/main/SYSTEM_STATUS.md)). See [Node Overview](../node/overview.md).
 

@@ -1,5 +1,7 @@
 # Governance module (`blvm-governance`)
 
+Listed in [`registry/modules.json`](https://github.com/BTCDecoded/blvm/blob/main/registry/modules.json). Pin it under `[modules]` for [registry bootstrap](overview.md#registry-bootstrap-recommended). A fresh node does not load it.
+
 On-chain proposal tracking and optional webhook notifications for **`blvm-node`**. Distinct from the **Bitcoin Commons governance framework** documented under [Governance](../governance/overview.md): this page covers the **loadable module** only.
 
 ## Overview

@@ -1,5 +1,7 @@
 # Stratum V2 Module
 
+Not listed in [`registry/modules.json`](https://github.com/BTCDecoded/blvm/blob/main/registry/modules.json). Place the binary under `modules_dir`. A registry pin does not resolve.
+
 ## Overview
 
 The Stratum V2 module (`blvm-stratum-v2`) implements [Stratum V2 mining protocol](../node/mining-stratum-v2.md) support: server, pool management, and job distribution. For merge mining, see [Merge Mining (Separate Plugin)](#merge-mining-separate-plugin) below.
@@ -52,7 +54,7 @@ Pin in `blvm.toml`:
 
 ```toml
 [modules]
-registry_url = "https://raw.githubusercontent.com/BTCDecoded/blvm/main/registry/modules.json"
+registry_url = ""
 blvm-stratum-v2 = "0.1.*"
 ```
 

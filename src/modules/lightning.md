@@ -1,5 +1,7 @@
 # Lightning Network Module
 
+Not listed in [`registry/modules.json`](https://github.com/BTCDecoded/blvm/blob/main/registry/modules.json). Place the binary under `modules_dir`. A registry pin does not resolve.
+
 ## Overview
 
 The Lightning Network module (`blvm-lightning`) handles invoice verification and payment state for blvm-node. LNBits talks to an external wallet. The LDK provider keeps a channel manager inside the module process.
@@ -53,7 +55,7 @@ Pin in `blvm.toml`:
 
 ```toml
 [modules]
-registry_url = "https://raw.githubusercontent.com/BTCDecoded/blvm/main/registry/modules.json"
+registry_url = ""
 blvm-lightning = "0.1.*"
 ```
 

@@ -1,5 +1,7 @@
 # Miniscript module (`blvm-miniscript`)
 
+Listed in [`registry/modules.json`](https://github.com/BTCDecoded/blvm/blob/main/registry/modules.json). A fresh install pins it with `blvm-zmq` and `blvm-index`.
+
 Descriptor and PSBT helpers for **`blvm-node`**. Overrides two core JSON-RPC methods via the module RPC extender when loaded.
 
 ## Overview

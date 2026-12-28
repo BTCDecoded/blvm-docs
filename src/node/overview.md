@@ -108,7 +108,7 @@ graph TB
 ## Design Principles
 
 1. **Zero Consensus Re-implementation**: All consensus logic delegated to [blvm-consensus](../consensus/overview.md)
-2. **Protocol Abstraction**: Uses [blvm-protocol](../protocol/overview.md) for variant support (mainnet, testnet, regtest)
+2. **Protocol Abstraction**: Uses [blvm-protocol](../protocol/overview.md) for variant support (mainnet, testnet, testnet4, signet, regtest)
 3. **Pure Infrastructure**: Adds storage, networking, RPC, orchestration only
 4. **Feature-complete infrastructure**: Full node-style behavior (storage, P2P, RPC, modules) with [performance optimizations](performance.md); not a substitute for operational security review before production
 
