@@ -1,5 +1,7 @@
 # Selective Synchronization Module
 
+Listed in [`registry/modules.json`](https://github.com/BTCDecoded/blvm/blob/main/registry/modules.json). Pin it under `[modules]` for [registry bootstrap](overview.md#registry-bootstrap-recommended).
+
 The **blvm-selective-sync** module provides a configurable **sync policy**: operators can avoid serving or persisting certain flagged transaction content during IBD while keeping full cryptographic validation of the chain.
 
 ## Requirements

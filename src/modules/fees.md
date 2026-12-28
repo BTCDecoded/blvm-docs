@@ -1,5 +1,7 @@
 # Fee estimators (`blvm-fees`)
 
+Not listed in [`registry/modules.json`](https://github.com/BTCDecoded/blvm/blob/main/registry/modules.json). Place the binary under `modules_dir`. A registry pin does not resolve.
+
 `blvm-fees` publishes two named fee estimators to the node: `blend` and `blend-min`. `blend` follows LN-Zap `mergeFeeEstimates`. `blend-min` takes the per-target minimum, then a prefix minimum, so a longer target never quotes more than a shorter one. Every rate is an integer in sat/kvB.
 
 It is **not** a default module pin, and it is not in `registry/modules.json`. External fee data stays off until the operator selects an estimator. Source: [BTCDecoded/blvm-fees](https://github.com/BTCDecoded/blvm-fees). Crate: `blvm-fees` on crates.io.

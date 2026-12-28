@@ -1,5 +1,7 @@
 # Datum Module
 
+Not listed in [`registry/modules.json`](https://github.com/BTCDecoded/blvm/blob/main/registry/modules.json). Place the binary under `modules_dir`. A registry pin does not resolve.
+
 ## Overview
 
 The Datum module (`blvm-datum`) implements the DATUM Gateway mining protocol for Ocean pool support. Pool communication runs here; miners connect through `blvm-stratum-v2`.
@@ -75,7 +77,7 @@ Pin both modules in `blvm.toml`:
 
 ```toml
 [modules]
-registry_url = "https://raw.githubusercontent.com/BTCDecoded/blvm/main/registry/modules.json"
+registry_url = ""
 blvm-stratum-v2 = "0.1.*"
 blvm-datum = "0.1.*"
 ```

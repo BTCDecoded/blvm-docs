@@ -1,5 +1,7 @@
 # Marketplace module (`blvm-marketplace`)
 
+Listed in [`registry/modules.json`](https://github.com/BTCDecoded/blvm/blob/main/registry/modules.json). The GitHub repo is private, so a public registry bootstrap cannot download the release.
+
 Optional **module discovery, registry, and payment** integration for **`blvm-node`**. Most operators use **`[modules].registry_url`** bootstrap (GitHub Releases + `modules.json`) without loading this module.
 
 ## Overview
@@ -27,6 +29,8 @@ Optional pin (only if you use marketplace discovery/payments):
 registry_url = "https://raw.githubusercontent.com/BTCDecoded/blvm/main/registry/modules.json"
 blvm-marketplace = "0.1.*"
 ```
+
+A public node cannot download that release: `BTCDecoded/blvm-marketplace` is private. Place a binary you can obtain, then pin it.
 
 Legacy registry URL placement (still supported when `[modules].registry_url` is omitted):
 

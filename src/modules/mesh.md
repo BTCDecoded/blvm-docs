@@ -1,5 +1,7 @@
 # Commons Mesh Module
 
+Not listed in [`registry/modules.json`](https://github.com/BTCDecoded/blvm/blob/main/registry/modules.json). Place the binary under `modules_dir`. A registry pin does not resolve.
+
 Payment-gated mesh overlay for **blvm-node**: route discovery, replay prevention, optional payment proofs, and subprocess ModuleAPI. Wire format and smoke tests live in the [blvm-mesh](https://github.com/BTCDecoded/blvm-mesh) repo ([mesh transport](https://github.com/BTCDecoded/blvm-mesh/blob/main/docs/TRANSPORT.md), [mesh API](https://github.com/BTCDecoded/blvm-mesh/blob/main/API.md)).
 
 ## Install
@@ -37,7 +39,7 @@ Enable in node config (merge into your full `blvm.toml`: include `transport_pref
 
 ```toml
 [modules]
-registry_url = "https://raw.githubusercontent.com/BTCDecoded/blvm/main/registry/modules.json"
+registry_url = ""
 blvm-mesh = "0.1.*"
 ```
 

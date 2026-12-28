@@ -1,5 +1,7 @@
 # FIBRE module (`blvm-fibre`)
 
+Not listed in [`registry/modules.json`](https://github.com/BTCDecoded/blvm/blob/main/registry/modules.json). Place the binary under `modules_dir`. A registry pin does not resolve.
+
 UDP/FEC **block** relay as a **loadable Commons module**. Distinct from Dandelion++ transaction relay in [Privacy relay](../node/privacy-relay.md).
 
 ## Overview

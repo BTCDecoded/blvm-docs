@@ -1,5 +1,7 @@
 # Upstream connectors (`blvm-upstream`)
 
+Not listed in [`registry/modules.json`](https://github.com/BTCDecoded/blvm/blob/main/registry/modules.json). Place the binary under `modules_dir`. A registry pin does not resolve.
+
 `blvm-upstream` fetches tip and fee data from outside the node: mempool.space, Esplora, and a bitcoind JSON-RPC endpoint. It serves that data to other modules through the `blvm.upstream.v1` module API. [blvm-fees](fees.md) is the consumer in this repository set.
 
 It is **not** a default module pin, and it is not in `registry/modules.json`. Source: [BTCDecoded/blvm-upstream](https://github.com/BTCDecoded/blvm-upstream). Crate: `blvm-upstream` on crates.io.

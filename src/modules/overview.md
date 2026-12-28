@@ -4,13 +4,7 @@ BLVM node runs optional features as separate, process-isolated modules. See [Bui
 
 ## Available modules
 
-**Core integration modules** (documented in this book):
-
-- **[Lightning Network Module](lightning.md)**: Lightning payment processing (LNBits, LDK, Stub)
-- **[Commons Mesh Module](mesh.md)**: Payment-gated mesh overlay; four JSON-RPC methods when loaded
-- **[Stratum V2 Module](stratum-v2.md)**: Stratum V2 mining protocol
-- **[Datum Module](datum.md)**: DATUM Gateway (with Stratum V2)
-- **[Selective Sync Module](selective-sync.md)**: IBD sync policy and witness filtering
+Registry membership comes from [`registry/modules.json`](https://github.com/BTCDecoded/blvm/blob/main/registry/modules.json). Each module page repeats that status.
 
 **Registry modules** (bootstrap from `registry/modules.json`):
 
@@ -19,13 +13,17 @@ BLVM node runs optional features as separate, process-isolated modules. See [Bui
 - **blvm-payment**: payment, vault, pool, and congestion RPC. Not in the default module pins ([Payment module](payment.md)).
 - **blvm-miniscript**: Descriptor / PSBT RPC overrides ([Miniscript module](miniscript.md))
 - **blvm-governance**: On-chain proposal webhook module ([Governance module](governance-module.md))
-- **blvm-marketplace**: Optional registry/payments ([Marketplace module](marketplace-module.md))
+- **blvm-marketplace**: Optional registry/payments ([Marketplace module](marketplace-module.md)). The GitHub repo is private, so a public registry bootstrap cannot download the release.
 - **blvm-selective-sync**: Registry policy, P2P serve denylists, and IBD witness/OP_RETURN strip ([Selective Sync](selective-sync.md))
 
 A fresh install pins **blvm-miniscript**, **blvm-zmq**, and **blvm-index** (`default_enabled_modules` in `blvm-node/src/config/mod.rs`).
 
 **Not in the registry** (build or download the release yourself, then place it per [Manual placement](#manual-placement)):
 
+- **[Lightning Network Module](lightning.md)**: Lightning payment processing (LNBits, LDK, Stub)
+- **[Commons Mesh Module](mesh.md)**: Payment-gated mesh overlay; four JSON-RPC methods when loaded
+- **[Stratum V2 Module](stratum-v2.md)**: Stratum V2 mining protocol
+- **[Datum Module](datum.md)**: DATUM Gateway (with Stratum V2)
 - **blvm-fibre**: FIBRE UDP/FEC block relay ([FIBRE module](fibre.md)). Dropped from the registry until `[downloads]` exists (`blvm` 0449603)
 - **blvm-fees**: `blend` and `blend-min` fee estimators ([Fee estimators](fees.md))
 - **blvm-upstream**: mempool.space, Esplora, and bitcoind connectors behind `blvm.upstream.v1` ([Upstream connectors](upstream.md))
@@ -60,8 +58,9 @@ Pin modules in `blvm.toml` under **`[modules]`** (merge into your existing file:
 ```toml
 [modules]
 registry_url = "https://raw.githubusercontent.com/BTCDecoded/blvm/main/registry/modules.json"
-blvm-mesh = "0.1.*"
+blvm-miniscript = "0.1.*"
 blvm-zmq = "0.1.*"
+blvm-index = "0.1.*"
 ```
 
 The node downloads version-pinned binaries from GitHub Releases (`sha256sums.txt` on each tag) when a pinned module is missing on disk. See [blvm README](https://github.com/BTCDecoded/blvm/blob/main/README.md) in the `blvm` repository for the full bootstrap contract.

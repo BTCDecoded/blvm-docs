@@ -42,7 +42,7 @@ The arrows are stack order. The import edges are on [Crate dependencies](compone
 
 ### Stack layer 3: [blvm-protocol](../protocol/overview.md) (Protocol Abstraction)
 - Bitcoin protocol abstraction for multiple variants
-- Supports mainnet, testnet, regtest
+- Supports mainnet, testnet, testnet4, signet, regtest
 - Commons-specific protocol extensions ([UTXO commitments](../node/utxo-commitments.md), ban list sharing)
 - BIP implementations (BIP152, BIP157, BIP158, BIP173/350/351)
 

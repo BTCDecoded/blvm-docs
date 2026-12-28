@@ -1,5 +1,7 @@
 # Script history (`blvm-index`)
 
+Listed in [`registry/modules.json`](https://github.com/BTCDecoded/blvm/blob/main/registry/modules.json). A fresh install pins it with `blvm-miniscript` and `blvm-zmq`.
+
 `blvm-index` keeps the script-history database format. The node binds Electrum (`[services.electrum]`) and Esplora (`[services.esplora]`). This process does not bind them. An unset service `listen` does not open a port.
 
 Script history for outputs created on chain, and for spends of those outputs. The module process owns the database. It does not open the node chain store, and it does not hold keys.

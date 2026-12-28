@@ -237,6 +237,8 @@ blvm --network mainnet --rpc-addr 127.0.0.1:8332 health
 # HTTP health on the RPC port (GET: same port as JSON-RPC)
 curl -s http://127.0.0.1:8332/health # mainnet: quick status
 curl -s http://127.0.0.1:18332/health # testnet
+curl -s http://127.0.0.1:48332/health # testnet4
+curl -s http://127.0.0.1:38332/health # signet
 curl -s http://127.0.0.1:18443/health # regtest
 curl -s http://127.0.0.1:18443/health/live # liveness (same body as /health)
 curl -s http://127.0.0.1:18443/health/ready # readiness (healthy only)
