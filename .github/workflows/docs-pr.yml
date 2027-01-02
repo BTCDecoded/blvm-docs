@@ -13,6 +13,9 @@ on:
       - 'theme/**'
       - 'hub/**'
       - 'docs/**'
+      - '.gitmodules'
+      - 'README.md'
+      - 'CONTRIBUTING.md'
       - '.github/workflows/deploy.yml'
       - '.github/workflows/docs-pr.yml'
 

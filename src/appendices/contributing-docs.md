@@ -2,7 +2,7 @@
 
 ## Documentation Philosophy
 
-The public book is built from **`blvm-docs`**: most content is authored in **`src/`**. A **small, explicit** set of pages uses mdBook **`{{#include}}`** to embed files from a local **`modules/`** checkout (governance narrative and governance **config YAML** verified in deploy CI). The Orange Paper and Consensus Spec live on [thebitcoincommons.org](https://thebitcoincommons.org), see [Orange Paper](../reference/orange-paper.md). Crate-specific documentation (e.g. `blvm-consensus/docs/`) stays in those repositories; this book **links** to them or summarizes them unless you add another include.
+The public book is built from **`blvm-docs`**: most content is authored in **`src/`**. A **small, explicit** set of pages uses mdBook **`{{#include}}`** to embed files from a local **`modules/`** checkout (governance narrative and governance **config YAML** verified in deploy CI). The Orange Paper and Consensus Spec live on [thebitcoincommons.org](https://thebitcoincommons.org), see [Orange Paper](../reference/orange-paper.md). Do not vendor `blvm-spec` or commit spec markdown in this repository. Crate-specific documentation (e.g. `blvm-consensus/docs/`) stays in those repositories; this book **links** to them or summarizes them unless you add another include.
 
 **Where to contribute:**
 - Component-specific documentation → Edit in the source repository (e.g., `blvm-consensus/docs/`)

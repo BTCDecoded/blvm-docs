@@ -1,6 +1,3 @@
-[submodule "modules/blvm-spec"]
-	path = modules/blvm-spec
-	url = https://github.com/BTCDecoded/blvm-spec.git
 [submodule "modules/blvm-consensus"]
 	path = modules/blvm-consensus
 	url = https://github.com/BTCDecoded/blvm-consensus.git

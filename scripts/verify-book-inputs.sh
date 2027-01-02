@@ -5,6 +5,8 @@ set -euo pipefail
 ROOT="${1:-.}"
 cd "$ROOT"
 
+./scripts/check-no-spec-copy.sh "$ROOT"
+
 required=(
   modules/governance/README.md
   modules/governance/GOVERNANCE.md

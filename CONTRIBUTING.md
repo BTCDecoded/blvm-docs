@@ -90,7 +90,7 @@ repository-root/
  ln -sf ../../governance governance
  ```
 
- The **[Orange Paper](https://thebitcoincommons.org/orange-paper.html)** and **[Consensus Spec](https://thebitcoincommons.org/spec.html)** are **not** included in this book, see [reference/orange-paper.md](src/reference/orange-paper.md).
+ The **[Orange Paper](https://thebitcoincommons.org/orange-paper.html)** and **[Consensus Spec](https://thebitcoincommons.org/spec.html)** are **not** included in this book, see [reference/orange-paper.md](src/reference/orange-paper.md). Do not add a `blvm-spec` submodule or commit spec markdown here.
 
 3. Serve locally:
 
