@@ -43,7 +43,7 @@ The **Orange Paper** name refers to the extended formal specification (`THE_ORAN
 
 ## Source and changes
 
-All spec markdown is maintained in **[blvm-spec](https://github.com/BTCDecoded/blvm-spec)** (Layer 1 constitutional repo). The commons viewers load the same-origin copies under `/assets/spec/`, which Pages rebuilds from `blvm-spec` `main`. Edit the markdown there and open a pull request. Do not expect the full spec text in **blvm-docs**.
+All spec markdown is maintained in **[blvm-spec](https://github.com/BTCDecoded/blvm-spec)** (Layer 1 constitutional repo). The commons viewers load the same-origin copies under `/assets/spec/`, which Pages rebuilds from `blvm-spec` `main`. Edit the markdown there and open a pull request. **blvm-docs** does not vendor that repository or keep a copy of the spec text.
 
 ## In BLVM
 
